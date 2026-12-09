@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/PortfolioApi/PortfolioApi.csproj" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="frontend/PortfolioClient/PortfolioClient.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/PortfolioAnalyzer.Shared/PortfolioAnalyzer.Shared.csproj" />
+  </Folder>
+</Solution>
