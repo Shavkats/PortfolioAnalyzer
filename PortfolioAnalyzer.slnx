@@ -8,4 +8,7 @@
   <Folder Name="/Shared/">
     <Project Path="Shared/PortfolioAnalyzer.Shared/PortfolioAnalyzer.Shared.csproj" />
   </Folder>
+  <Folder Name="/tools/">
+    <File Path="../../../Users/shavk/Documents/Projects/PortfolioAnalyzer/tools/generate_data.py" />
+  </Folder>
 </Solution>
