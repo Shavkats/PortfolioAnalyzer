@@ -11,10 +11,9 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy(CorsPolicy, policy =>
     {
-        // SignalR negotiation needs AllowCredentials(), if it is missing, REST calls
-        // work fine but the /hubs/prices negotiate request fails with a CORS error.
-        // Any loopback origin is accepted for local development
-        // Need to be replaced with an explicit WithOrigins(...) list before deploying.
+        // Allow credentials for SignalR negotiation.
+        // Accept loopback origins for local development only.
+        // Restrict this to specific origins before deploying.
         policy.SetIsOriginAllowed(origin => Uri.TryCreate(origin, UriKind.Absolute, out var uri) && uri.IsLoopback)
               .AllowAnyHeader()
               .AllowAnyMethod()
