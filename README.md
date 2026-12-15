@@ -250,10 +250,6 @@ SQLite is a file-based database, so no separate database server is required for 
 
 ![Rebalancing placeholder](docs/screenshots/rebalancing.png)
 
-### Security price history
-
-![Security chart placeholder](docs/screenshots/security-detail.png)
-
 ## License
 
 License information has not been included in this repository.
